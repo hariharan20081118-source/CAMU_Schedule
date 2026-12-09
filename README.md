@@ -30,10 +30,10 @@ Add a header/footer displaying copyright information.
 ### Step 8:
 Publish the website in the LocalHost.
 
-## PROGRAM :
-
 
 ## OUTPUT:
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-09 at 11 01 38 PM" src="https://github.com/user-attachments/assets/88f0ced3-4640-4e37-ba28-669a7bd14af7" />
 
 
 ## RESULT:
